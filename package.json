@@ -1,0 +1,56 @@
+{
+  "name": "form",
+  "version": "1.0.0",
+  "description": "Pure CSS form system for the FSCSS ecosystem — floating-label inputs, textarea, select, validation states, checkbox, radio, switch, and buttons.",
+  "extension": "fscss",
+  "fscss_version": "^1.1.24",
+  "blocked_methods": [],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fscss-ttr/form.fscss"
+  },
+  "bugs": {
+    "url": "https://github.com/fscss-ttr/form.fscss/issues"
+  },
+  "file": {
+    "usage": {
+      "directive": "form-*",
+      "helpers": [
+        "form-root",
+        "form-group",
+        "form-input",
+        "form-label",
+        "form-float",
+        "form-textarea",
+        "form-select",
+        "form-select-arrow",
+        "form-help",
+        "form-validation",
+        "form-checkbox",
+        "form-radio",
+        "form-switch",
+        "form-btn",
+        "form-btn-primary",
+        "form-btn-ghost"
+      ]
+    },
+    "modules": [
+      "./form.fscss"
+    ],
+    "remote": "./form.fscss"
+  },
+  "author": {
+    "name": "fscss-ttr"
+  },
+  "keywords": [
+    "fscss",
+    "css",
+    "forms",
+    "css-only",
+    "floating-label",
+    "checkbox-hack",
+    "validation",
+    "ui-kit"
+  ],
+  "license": "MIT"
+}
