@@ -67,10 +67,10 @@ Two native CSS mechanisms do all the heavy lifting — no JavaScript anywhere in
 
 ## 3. Installation
 
-**CDN / Runtime:**
+**CDN / Runtime (prototyping):**
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/fscss@1.1.24/exec.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/fscss@1.2.6/runtime.min.js" defer></script>
 <style>
   @import((*) from form)
 </style>
@@ -261,7 +261,7 @@ Add `.is-error` or `.is-success` directly to `.form-group` in markup — the mix
 ## 13. Full Example — Signup Form
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/fscss@1.1.24/exec.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/fscss@1.2.6/runtime.min.js" defer></script>
 
 <style>
 @import((*) from form)
